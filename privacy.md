@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **App:** Auditorium Audiobook Player
-**Effective date:** 24 June 2026
+**Effective date:** 12 July 2026
 
 Auditorium is an audiobook player. Your audiobooks and your listening stay on
 your device. We do not require an account or login, and we do not sell your
