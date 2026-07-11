@@ -76,8 +76,11 @@ knowingly collect personal information from children under 13.
 
 ## Your choices
 
-You can stop all data collection at any time by uninstalling the app through
-your device's standard procedure.
+Analytics collection is optional. In the EU, EEA, and UK we ask for your
+consent before collecting any usage data. You can turn analytics on or off at
+any time with the **"Share anonymous usage data"** switch in Settings, and
+withdrawing consent takes effect immediately. You can also stop all data collection by uninstalling the app
+through your device's standard procedure.
 
 ## Changes to this policy
 
